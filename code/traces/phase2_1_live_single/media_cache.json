@@ -1,0 +1,22 @@
+{
+  "c1005e4d3678db88d667ad5b": {
+    "ad_id": "ad_13",
+    "media_type": "video",
+    "status": "inspected",
+    "cached": false,
+    "media_files": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "observation": "Based on the video, here are the visual details comparing the opening shots to later shots:\n\n### **Opening Shots (00:00 – 00:03)**\n* **00:00 – 00:01:** A smiling woman in a green knit top is shown receiving a green iced Starbucks beverage, accompanied by the on-screen text:  \n  * *\"STARBUCKS® REWARDS\"*  \n  * *\"Coffee break? We've got you.\"*\n* **00:02 – 00:03:** A close-up shot of a person in a denim jacket holding a smartphone and car keys, accompanied by the text:  \n  * *\"Order ahead in the app\"*\n\n---\n\n### **Later Shots (00:04 – 00:09)**\n* **00:04 – 00:06:** The scene transitions to a close-up background of swirling espresso crema/coffee bubbles. Overlaid on the screen is text stating *\"Pick the time that works for you\"* along with a mock-up of the Starbucks app's **Pickup time** selector showing options such as *\"ASAP in 3–6 mins\"*, *\"11:10–11:15\"*, and *\"11:15–11:20\"*.\n* **00:07 – 00:09:** Over the continuing espresso/coffee background, the final call-to-action text appears:  \n  * *\"Download the app and join\"*  \n  * Fine print at the bottom: *\"At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.\"*"
+  },
+  "ae4d22f0d2ca46727b1e8d2d": {
+    "ad_id": "ad_13",
+    "media_type": "video",
+    "status": "inspected",
+    "cached": false,
+    "media_files": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "observation": "Based on the video:\n\n* **Opening shots (00:00–00:03):** \n  * **00:00–00:01:** Shows a smiling woman receiving an iced green Starbucks drink in a cup, accompanied by the on-screen text *\"Coffee break? We've got you.\"* under the header *\"STARBUCKS® REWARDS\"*.\n  * **00:02–00:03:** Transitions to a close-up of a person wearing a denim jacket holding a smartphone and car keys outdoors, with the text *\"Order ahead in the app\"*.\n\n* **Later shots (00:04–00:09):** \n  * The scene shifts to a swirling macro view of coffee/espresso crema.\n  * **00:04–00:06:** Displays a Starbucks app pickup time interface overlay showing options such as *\"ASAP in 3–6 mins\"* and scheduled intervals like *\"11:10–11:15\"*, with the text *\"Pick the time that works for you\"*.\n  * **00:07–00:09:** The app interface disappears, displaying the call-to-action text *\"Download the app and join\"* over the swirling coffee background, along with terms and restrictions at the bottom."
+  }
+}

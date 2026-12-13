@@ -1,0 +1,61 @@
+{
+  "case_id": "case_500",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "provider": "none",
+  "model": "none",
+  "started_at": "2026-12-13T09:37:47.637664+00:00",
+  "finished_at": "2026-12-13T09:37:47.638661+00:00",
+  "preloaded_evidence_keys": [
+    "active_ad_limits",
+    "campaign_brief",
+    "creatives",
+    "deterministic_baseline",
+    "performance_candidates",
+    "scopes"
+  ],
+  "tools_called": [],
+  "deduplicated_or_blocked_calls": [],
+  "evidence_refs_retrieved": [
+    "ad-limit_594",
+    "ad-limit_595",
+    "ad_139",
+    "ad_140",
+    "campaign_30",
+    "case_500",
+    "delivery_2443",
+    "delivery_2444",
+    "outcome-report_5121",
+    "outcome-report_5122",
+    "outcome-report_5123",
+    "outcome-report_5124",
+    "scope_1435",
+    "scope_1436",
+    "secondary-report_2454",
+    "secondary-report_2455"
+  ],
+  "llm_interactions": [],
+  "validation_results": [],
+  "final_decision": {
+    "case_id": "case_500",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1435\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1436\"},\"allocation_usd\":55}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1435\"},\"spend_usd\":875.84,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.15,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":70,\"denominator\":765}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1436\"},\"spend_usd\":875.84,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.93,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":392}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_500\",\"detail\":\"Objective cost_per_outcome, budget $130.0, cutoff 2026-11-11, limit workflow_verification_failure_rate <= 12.0%.\"},{\"source_id\":\"scope_1435\",\"detail\":\"eligible=1, max_spend_usd=90.0, region=Northeast.\"},{\"source_id\":\"scope_1436\",\"detail\":\"eligible=1, max_spend_usd=75.0, region=West Coast.\"},{\"source_id\":\"delivery_2443\",\"detail\":\"Historical delivery for ad_139 in scope_1435.\"},{\"source_id\":\"outcome-report_5122\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_2454\",\"detail\":\"Secondary metric report (confirmed).\"},{\"source_id\":\"ad-limit_594\",\"detail\":\"Active ad limit at cutoff 2026-11-11.\"},{\"source_id\":\"delivery_2444\",\"detail\":\"Historical delivery for ad_140 in scope_1436.\"},{\"source_id\":\"outcome-report_5124\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_2455\",\"detail\":\"Secondary metric report (confirmed).\"},{\"source_id\":\"ad-limit_595\",\"detail\":\"Active ad limit at cutoff 2026-11-11.\"}]",
+    "rationale": "Deterministic constraint-verified fallback allocation: ad_139 in scope_1435 ($75), ad_140 in scope_1436 ($55); unallocated $0. (LLM step fallback: No LLM provider configured.)"
+  },
+  "errors_and_retries": [
+    "No LLM provider configured."
+  ],
+  "fallback_used": true,
+  "decision_source": "deterministic_fallback",
+  "usages": [],
+  "total_model_calls": 0,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "total_tokens": 0,
+  "total_latency_ms": 0.0,
+  "estimated_cost_usd": null
+}

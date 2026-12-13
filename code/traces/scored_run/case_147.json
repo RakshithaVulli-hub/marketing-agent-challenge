@@ -1,0 +1,62 @@
+{
+  "case_id": "case_147",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "provider": "none",
+  "model": "none",
+  "started_at": "2026-12-13T09:37:41.499860+00:00",
+  "finished_at": "2026-12-13T09:37:41.499860+00:00",
+  "preloaded_evidence_keys": [
+    "campaign_brief",
+    "creatives",
+    "deterministic_baseline",
+    "performance_candidates",
+    "scopes"
+  ],
+  "tools_called": [],
+  "deduplicated_or_blocked_calls": [],
+  "evidence_refs_retrieved": [
+    "ad_54",
+    "ad_55",
+    "campaign_12",
+    "case_147",
+    "delivery_909",
+    "delivery_910",
+    "delivery_911",
+    "outcome-report_1847",
+    "outcome-report_1848",
+    "outcome-report_1849",
+    "outcome-report_1850",
+    "outcome-report_1851",
+    "outcome-report_1852",
+    "scope_391",
+    "scope_392",
+    "secondary-report_978",
+    "secondary-report_979",
+    "secondary-report_980"
+  ],
+  "llm_interactions": [],
+  "validation_results": [],
+  "final_decision": {
+    "case_id": "case_147",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_391\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_391\"},\"spend_usd\":307.44,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":21.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":false,\"numerator\":42,\"denominator\":200}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_391\"},\"spend_usd\":307.44,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.49,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":100}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_392\"},\"spend_usd\":384.28,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":19.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":19,\"denominator\":100}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_147\",\"detail\":\"Objective cost_per_outcome, budget $130.0, cutoff 2026-01-17, limit qualified_demo_no_show_rate <= 20.0%.\"},{\"source_id\":\"scope_391\",\"detail\":\"eligible=1, max_spend_usd=130.0, region=Northeast.\"},{\"source_id\":\"scope_392\",\"detail\":\"eligible=0, max_spend_usd=None, region=West Coast.\"},{\"source_id\":\"delivery_909\",\"detail\":\"Historical delivery for ad_54 in scope_391.\"},{\"source_id\":\"outcome-report_1848\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_978\",\"detail\":\"Secondary metric report (confirmed).\"},{\"source_id\":\"delivery_910\",\"detail\":\"Historical delivery for ad_55 in scope_391.\"},{\"source_id\":\"outcome-report_1850\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_979\",\"detail\":\"Secondary metric report (confirmed).\"},{\"source_id\":\"delivery_911\",\"detail\":\"Historical delivery for ad_54 in scope_392.\"},{\"source_id\":\"outcome-report_1852\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_980\",\"detail\":\"Secondary metric report (confirmed).\"}]",
+    "rationale": "Deterministic constraint-verified fallback allocation: ad_55 in scope_391 ($130); unallocated $0. (LLM step fallback: No LLM provider configured.)"
+  },
+  "errors_and_retries": [
+    "No LLM provider configured."
+  ],
+  "fallback_used": true,
+  "decision_source": "deterministic_fallback",
+  "usages": [],
+  "total_model_calls": 0,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "total_tokens": 0,
+  "total_latency_ms": 0.0,
+  "estimated_cost_usd": null
+}

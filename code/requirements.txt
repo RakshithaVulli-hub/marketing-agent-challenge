@@ -1,0 +1,16 @@
+# Core runtime & schema validation
+pydantic>=2.0.0,<3.0.0
+python-dotenv>=1.0.0
+
+# Data & multimodal creative inspection
+pandas>=2.0.0
+pillow>=10.0.0
+
+# Configurable LLM providers (install the provider SDKs you configure in .env)
+openai>=1.40.0
+anthropic>=0.34.0
+google-genai>=0.5.0
+httpx>=0.27.0
+
+# Development & testing
+pytest>=8.0.0

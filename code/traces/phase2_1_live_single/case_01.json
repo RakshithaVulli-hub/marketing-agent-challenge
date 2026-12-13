@@ -1,0 +1,286 @@
+{
+  "case_id": "case_01",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "started_at": "2026-12-13T09:17:48.573603+00:00",
+  "finished_at": "2026-12-13T09:21:26.882838+00:00",
+  "tools_called": [
+    {
+      "turn": 1,
+      "name": "get_campaign_brief",
+      "arguments": {},
+      "result_summary": "keys=['case_id', 'campaign_id', 'title', 'about', 'primary_metric_text', 'qualifying_outcome_text', 'total_budget_text', 'testing_allowance_text', 'decision_deadline_text', 'request_constraints'], bytes=1379"
+    },
+    {
+      "turn": 1,
+      "name": "get_case_scopes",
+      "arguments": {},
+      "result_summary": "keys=['case_id', 'scopes'], bytes=537"
+    },
+    {
+      "turn": 1,
+      "name": "get_ad_performance",
+      "arguments": {},
+      "result_summary": "keys=['case_id', 'as_of', 'decision_deadline', 'objective', 'primary_unit', 'secondary_rule', 'candidates'], bytes=3047"
+    },
+    {
+      "turn": 1,
+      "name": "get_ad_limits_and_capacity",
+      "arguments": {},
+      "result_summary": "keys=['case_id', 'as_of', 'active_ad_limits', 'scope_caps'], bytes=470"
+    },
+    {
+      "turn": 1,
+      "name": "get_ab_tests",
+      "arguments": {},
+      "result_summary": "keys=['case_id', 'as_of', 'ab_tests'], bytes=1970"
+    },
+    {
+      "turn": 2,
+      "name": "get_creative_details",
+      "arguments": {
+        "include_video_segments": true
+      },
+      "result_summary": "keys=['case_id', 'ads', 'video_segments_by_delivery'], bytes=1748"
+    },
+    {
+      "turn": 3,
+      "name": "validate_proposed_allocation",
+      "arguments": {
+        "allocations": []
+      },
+      "result_summary": "keys=['valid', 'errors', 'proposed_total_usd', 'proposed_unallocated_usd', 'deterministic_baseline'], bytes=338"
+    },
+    {
+      "turn": 4,
+      "name": "validate_proposed_allocation",
+      "arguments": {
+        "allocations": [
+          {
+            "allocation_usd": 110,
+            "scope_id": "scope_29",
+            "ad_variant_id": "ad_13"
+          },
+          {
+            "allocation_usd": 55,
+            "ad_variant_id": "ad_12",
+            "scope_id": "scope_110"
+          }
+        ]
+      },
+      "result_summary": "keys=['valid', 'errors', 'proposed_total_usd', 'proposed_unallocated_usd', 'deterministic_baseline'], bytes=339"
+    },
+    {
+      "turn": 5,
+      "name": "inspect_creative_media",
+      "arguments": {
+        "ad_id": "ad_13",
+        "focus_question": "What visual happens in the opening shot (00:00-00:03) versus later shots?"
+      },
+      "result_summary": "keys=['ad_id', 'media_type', 'status', 'cached', 'media_files', 'observation'], bytes=1150"
+    },
+    {
+      "turn": 6,
+      "name": "get_delivery_details",
+      "arguments": {
+        "ad_id": "ad_13"
+      },
+      "result_summary": "keys=['case_id', 'as_of', 'deliveries'], bytes=2924"
+    }
+  ],
+  "evidence_refs_retrieved": [
+    "ab-test_01",
+    "ad-limit_01",
+    "ad_12",
+    "ad_13",
+    "ad_17",
+    "campaign_03",
+    "case_01",
+    "delivery_01",
+    "delivery_02",
+    "delivery_03",
+    "delivery_04",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_01",
+    "outcome-report_02",
+    "outcome-report_03",
+    "outcome-report_04",
+    "outcome-report_05",
+    "outcome-report_06",
+    "outcome-report_07",
+    "outcome-report_08",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_110",
+    "scope_1265",
+    "scope_1360",
+    "scope_261",
+    "scope_262",
+    "scope_29",
+    "secondary-report_01",
+    "secondary-report_02",
+    "secondary-report_03",
+    "secondary-report_04",
+    "secondary-report_586",
+    "secondary-report_587",
+    "video-segment_01",
+    "video-segment_02",
+    "video-segment_471",
+    "video-segment_472"
+  ],
+  "llm_interactions": [
+    {
+      "turn": 1,
+      "phase": "tool_loop",
+      "tool_calls": [
+        "get_campaign_brief",
+        "get_case_scopes",
+        "get_ad_performance",
+        "get_ad_limits_and_capacity",
+        "get_ab_tests"
+      ],
+      "has_text": false,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "turn": 2,
+      "phase": "tool_loop",
+      "tool_calls": [
+        "get_creative_details"
+      ],
+      "has_text": false,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "turn": 3,
+      "phase": "tool_loop",
+      "tool_calls": [
+        "validate_proposed_allocation"
+      ],
+      "has_text": false,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "turn": 4,
+      "phase": "tool_loop",
+      "tool_calls": [
+        "validate_proposed_allocation"
+      ],
+      "has_text": false,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "turn": 5,
+      "phase": "tool_loop",
+      "tool_calls": [
+        "inspect_creative_media"
+      ],
+      "has_text": false,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "turn": 6,
+      "phase": "tool_loop",
+      "tool_calls": [
+        "get_delivery_details"
+      ],
+      "has_text": false,
+      "finish_reason": "FinishReason.STOP"
+    }
+  ],
+  "validation_results": [],
+  "final_decision": {
+    "case_id": "case_01",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_29\"},\"allocation_usd\":110},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_110\"},\"allocation_usd\":55}]",
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_110\"},\"spend_usd\":72.0,\"qualifying_outcomes\":8,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":1,\"denominator\":25}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_110\"},\"spend_usd\":72.0,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":12.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false,\"numerator\":3,\"denominator\":25}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_29\"},\"spend_usd\":90.0,\"qualifying_outcomes\":9,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"denominator\":28,\"value\":null,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_29\"},\"spend_usd\":90.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":3.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":1,\"denominator\":30}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_01\",\"detail\":\"Objective cost_per_outcome, budget $180.0, cutoff 2026-06-05, limit seven_day_uninstall_rate <= 10.0%.\"},{\"source_id\":\"scope_110\",\"detail\":\"eligible=1, max_spend_usd=70.0, region=Boston.\"},{\"source_id\":\"scope_29\",\"detail\":\"eligible=1, max_spend_usd=110.0, region=Seattle.\"},{\"source_id\":\"delivery_02\",\"detail\":\"Historical delivery for ad_12 in scope_110.\"},{\"source_id\":\"outcome-report_04\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_02\",\"detail\":\"Secondary metric report (confirmed).\"},{\"source_id\":\"ad-limit_01\",\"detail\":\"Active ad limit at cutoff 2026-06-05.\"},{\"source_id\":\"delivery_01\",\"detail\":\"Historical delivery for ad_13 in scope_110.\"},{\"source_id\":\"outcome-report_02\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_01\",\"detail\":\"Secondary metric report (confirmed).\"},{\"source_id\":\"delivery_04\",\"detail\":\"Historical delivery for ad_12 in scope_29.\"},{\"source_id\":\"outcome-report_08\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_04\",\"detail\":\"Secondary metric report (pending).\"},{\"source_id\":\"delivery_03\",\"detail\":\"Historical delivery for ad_13 in scope_29.\"},{\"source_id\":\"outcome-report_06\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_03\",\"detail\":\"Secondary metric report (confirmed).\"}]",
+    "rationale": "Deterministic constraint-verified fallback allocation: ad_13 in scope_29 ($110), ad_12 in scope_110 ($55); unallocated $15. (LLM step fallback: LLM provider failure: Gemini rate limit exceeded: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h38m33.26429301s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81513s'}]}})"
+  },
+  "errors_and_retries": [
+    "LLM provider failure: Gemini rate limit exceeded: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h38m33.26429301s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81513s'}]}}"
+  ],
+  "fallback_used": true,
+  "decision_source": "deterministic_fallback",
+  "usages": [
+    {
+      "model": "gemini-3.8-flash",
+      "provider": "gemini",
+      "input_tokens": 1593,
+      "output_tokens": 64,
+      "thoughts_tokens": 21,
+      "total_tokens": 1678,
+      "latency_ms": 35683.53,
+      "estimated_cost_usd": 0.0015135
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "provider": "gemini",
+      "input_tokens": 4185,
+      "output_tokens": 20,
+      "thoughts_tokens": 145,
+      "total_tokens": 4350,
+      "latency_ms": 30720.4,
+      "estimated_cost_usd": 0.0037575
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "provider": "gemini",
+      "input_tokens": 5047,
+      "output_tokens": 16,
+      "thoughts_tokens": 387,
+      "total_tokens": 5450,
+      "latency_ms": 14268.3,
+      "estimated_cost_usd": 0.0052965
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "provider": "gemini",
+      "input_tokens": 5576,
+      "output_tokens": 80,
+      "thoughts_tokens": 516,
+      "total_tokens": 6172,
+      "latency_ms": 41107.77,
+      "estimated_cost_usd": 0.006417
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "provider": "gemini",
+      "input_tokens": 6299,
+      "output_tokens": 54,
+      "thoughts_tokens": 59,
+      "total_tokens": 6412,
+      "latency_ms": 11637.03,
+      "estimated_cost_usd": 0.005148
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "provider": "gemini",
+      "input_tokens": 6785,
+      "output_tokens": 23,
+      "thoughts_tokens": 28,
+      "total_tokens": 6836,
+      "latency_ms": 40641.45,
+      "estimated_cost_usd": 0.00528
+    }
+  ],
+  "total_model_calls": 6,
+  "total_input_tokens": 29485,
+  "total_output_tokens": 1413,
+  "total_tokens": 30898,
+  "total_latency_ms": 174058.48,
+  "estimated_cost_usd": 0.0274125
+}

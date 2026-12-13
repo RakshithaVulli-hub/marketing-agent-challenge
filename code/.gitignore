@@ -1,0 +1,17 @@
+@"
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+node_modules/
+build/
+dist/
+code.zip
+agent-trace.zip
+chat_transcript.zip
+"@ | Set-Content .gitignore

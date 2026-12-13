@@ -1,0 +1,62 @@
+{
+  "case_id": "case_243",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "provider": "none",
+  "model": "none",
+  "started_at": "2026-12-13T09:37:43.151183+00:00",
+  "finished_at": "2026-12-13T09:37:43.151183+00:00",
+  "preloaded_evidence_keys": [
+    "campaign_brief",
+    "creatives",
+    "deterministic_baseline",
+    "performance_candidates",
+    "scopes"
+  ],
+  "tools_called": [],
+  "deduplicated_or_blocked_calls": [],
+  "evidence_refs_retrieved": [
+    "ad_123",
+    "ad_124",
+    "campaign_26",
+    "case_243",
+    "delivery_994",
+    "delivery_995",
+    "delivery_996",
+    "outcome-report_2042",
+    "outcome-report_2043",
+    "outcome-report_2044",
+    "outcome-report_2045",
+    "outcome-report_2046",
+    "outcome-report_2047",
+    "scope_447",
+    "scope_448",
+    "secondary-report_1063",
+    "secondary-report_1064",
+    "secondary-report_1065"
+  ],
+  "llm_interactions": [],
+  "validation_results": [],
+  "final_decision": {
+    "case_id": "case_243",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_447\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_447\"},\"spend_usd\":969.72,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"net_value\",\"value\":7094.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":46,\"denominator\":575}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_447\"},\"spend_usd\":969.72,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"net_value\",\"value\":4574.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":450}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_448\"},\"spend_usd\":1212.12,\"qualifying_outcomes\":264,\"primary\":{\"name\":\"net_value\",\"value\":9875.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":49,\"denominator\":700}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_243\",\"detail\":\"Objective net_value, budget $155.0, cutoff 2026-06-21, limit coastal_collection_return_rate <= 8.0%.\"},{\"source_id\":\"scope_447\",\"detail\":\"eligible=1, max_spend_usd=155.0, region=New York.\"},{\"source_id\":\"scope_448\",\"detail\":\"eligible=0, max_spend_usd=None, region=Massachusetts.\"},{\"source_id\":\"delivery_994\",\"detail\":\"Historical delivery for ad_123 in scope_447.\"},{\"source_id\":\"outcome-report_2043\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_1063\",\"detail\":\"Secondary metric report (confirmed).\"},{\"source_id\":\"delivery_995\",\"detail\":\"Historical delivery for ad_124 in scope_447.\"},{\"source_id\":\"outcome-report_2045\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_1064\",\"detail\":\"Secondary metric report (confirmed).\"},{\"source_id\":\"delivery_996\",\"detail\":\"Historical delivery for ad_123 in scope_448.\"},{\"source_id\":\"outcome-report_2047\",\"detail\":\"Qualifying outcome report (confirmed).\"},{\"source_id\":\"secondary-report_1065\",\"detail\":\"Secondary metric report (confirmed).\"}]",
+    "rationale": "Deterministic constraint-verified fallback allocation: ad_123 in scope_447 ($155); unallocated $0. (LLM step fallback: No LLM provider configured.)"
+  },
+  "errors_and_retries": [
+    "No LLM provider configured."
+  ],
+  "fallback_used": true,
+  "decision_source": "deterministic_fallback",
+  "usages": [],
+  "total_model_calls": 0,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "total_tokens": 0,
+  "total_latency_ms": 0.0,
+  "estimated_cost_usd": null
+}
